@@ -48,10 +48,10 @@ Hotfix | 급하게 고쳐야 할 문제가 있을 경우 사용하는 브랜치.
 </body>
 </html>
 
+## commit message 작성 방법
 <html>
 <body>
 <!--StartFragment-->
-## commit message 작성 방법
 type: subject
 (enter)
 body
