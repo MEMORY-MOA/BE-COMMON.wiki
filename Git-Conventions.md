@@ -1,3 +1,4 @@
+`[#48] feat: 회원 가입 기능 구현SMS, 이메일 중복확인 API 개발`
 ## Commit Message Convention
 
 ### 메시지 구조
@@ -75,9 +76,6 @@ ex) Socket을 1:1에서 N:N으로 수정
  1:1 캡슐이 아니라 여러 명과 실시간으로 소통하는 것이기 때문에 수정
 <br/>
 <br/>
-**[#48] feat: 회원 가입 기능 구현**
-
-**SMS, 이메일 중복확인 API 개발**
 
 <!--EndFragment-->
 </body>
