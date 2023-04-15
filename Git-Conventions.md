@@ -47,3 +47,57 @@ Hotfix | 급하게 고쳐야 할 문제가 있을 경우 사용하는 브랜치.
 <!--EndFragment-->
 </body>
 </html>
+
+commit message는 다음과 같이 작성한다.
+type: subject
+(enter)
+body
+(enter)
+footer
+
+commit type
+feat : 새로운 기능 추가
+fix : 버그 수정
+design : CSS 등 사용자 UI 디자인 변경
+docs : 문서 수정
+style : 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
+refactor : 코드 리펙토링
+test : 테스트 코드, 리펙토링 테스트 코드 추가
+chore : 빌드 업무 수정, 패키지 매니저 수정
+comment : 주석 추가 및 변경
+ex) feat: 타임캡슐 생성
+feat 뒤에는 space 없고, : 뒤에만 space 있다.
+
+Body
+본문은 한 줄 당 72자 내로 작성
+최대한 상세히 작성
+무엇을 변경했는지 또는 왜 변경했는지 작성
+ex) Socket을 1:1에서 N:N으로 수정
+ 1:1 캡슐이 아니라 여러 명과 실시간으로 소통하는 것이기 때문에 수정
+
+Footer
+꼬리말은 선택사항이기 때문에 작성하지 않아도 된다.
+issue tracker를 작성할 때 사용
+이슈 트래커 유형은 다음 중 하나를 사용한다.
+Fixes: 이슈 수정중 (아직 해결되지 않은 경우)
+Resolves: 이슈를 해결했을 때 사용
+Ref: 참고할 이슈가 있을 때 사용
+Related to: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
+ex) Fixes: #45 Releated to #34, #23
+
+최종적인 예시는 다음과 같다.
+feat: 회원 가입 기능 구현
+
+SMS, 이메일 중복확인 API 개발
+
+Resolves: #123
+Ref: #456
+Related to: #48, #45
+
+
+이게 좀 복잡하다싶으면
+[#48] feat: 회원 가입 기능 구현
+
+SMS, 이메일 중복확인 API 개발
+
+이게 나을까 싶기도 함
