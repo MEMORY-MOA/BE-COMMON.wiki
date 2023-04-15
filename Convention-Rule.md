@@ -118,6 +118,8 @@ ex) this.name = name (O) / name = _name (X)
 
 ## 2.3. 검사할 수 없는 규칙
 
+검사할 수 없는 규칙은 따로 명세서를 작성하여 지킨다. 또한 Formatter에 없는 코드 스타일은 직접 만든다.
+
 **Checkstyle로 검사할 수 없는 규칙:** https://naver.github.io/hackday-conventions-java/#checkstyle-rule-limitation
 
 **Formatter에 직접 적용할 코드 스타일 설정하는 법:** https://www.jetbrains.com/help/idea/2021.1/configuring-code-style.html#editorconfig
