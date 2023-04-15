@@ -48,25 +48,15 @@ Hotfix | 급하게 고쳐야 할 문제가 있을 경우 사용하는 브랜치.
 </body>
 </html>
 
-commit message는 다음과 같이 작성한다.
+<html>
+<body>
+<!--StartFragment-->
+## commit message 작성 방법
 type: subject
 (enter)
 body
 (enter)
 footer
-
-commit type
-feat : 새로운 기능 추가
-fix : 버그 수정
-design : CSS 등 사용자 UI 디자인 변경
-docs : 문서 수정
-style : 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
-refactor : 코드 리펙토링
-test : 테스트 코드, 리펙토링 테스트 코드 추가
-chore : 빌드 업무 수정, 패키지 매니저 수정
-comment : 주석 추가 및 변경
-ex) feat: 타임캡슐 생성
-feat 뒤에는 space 없고, : 뒤에만 space 있다.
 
 Body
 본문은 한 줄 당 72자 내로 작성
@@ -101,3 +91,6 @@ Related to: #48, #45
 SMS, 이메일 중복확인 API 개발
 
 이게 나을까 싶기도 함
+<!--EndFragment-->
+</body>
+</html>
