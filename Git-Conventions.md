@@ -53,44 +53,32 @@ Hotfix | 급하게 고쳐야 할 문제가 있을 경우 사용하는 브랜치.
 <body>
 <!--StartFragment-->
 type: subject
+
 (enter)
+
 body
+
 (enter)
+
 footer
 
-Body
+
+Body (필수X - 변경사항 있을 시 필수!!!!)
 본문은 한 줄 당 72자 내로 작성
+
 최대한 상세히 작성
+
 무엇을 변경했는지 또는 왜 변경했는지 작성
+
 ex) Socket을 1:1에서 N:N으로 수정
+
  1:1 캡슐이 아니라 여러 명과 실시간으로 소통하는 것이기 때문에 수정
+<br/>
+<br/>
+**[#48] feat: 회원 가입 기능 구현**
 
-Footer
-꼬리말은 선택사항이기 때문에 작성하지 않아도 된다.
-issue tracker를 작성할 때 사용
-이슈 트래커 유형은 다음 중 하나를 사용한다.
-Fixes: 이슈 수정중 (아직 해결되지 않은 경우)
-Resolves: 이슈를 해결했을 때 사용
-Ref: 참고할 이슈가 있을 때 사용
-Related to: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
-ex) Fixes: #45 Releated to #34, #23
+**SMS, 이메일 중복확인 API 개발**
 
-최종적인 예시는 다음과 같다.
-feat: 회원 가입 기능 구현
-
-SMS, 이메일 중복확인 API 개발
-
-Resolves: #123
-Ref: #456
-Related to: #48, #45
-
-
-이게 좀 복잡하다싶으면
-[#48] feat: 회원 가입 기능 구현
-
-SMS, 이메일 중복확인 API 개발
-
-이게 나을까 싶기도 함
 <!--EndFragment-->
 </body>
 </html>
