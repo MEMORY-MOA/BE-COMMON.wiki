@@ -1,4 +1,4 @@
-`[#48] feat: 회원 가입 기능 구현SMS, 이메일 중복확인 API 개발`
+> [#48] feat: 회원 가입 기능 구현<br>SMS, 이메일 중복확인 API 개발
 ## Commit Message Convention
 
 ### 메시지 구조
