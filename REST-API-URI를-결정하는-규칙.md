@@ -31,6 +31,8 @@ http://moa.co.kr/time-capule/create (O)
 단수형으로 사용하는 것이 잘못된 것이 아니지만 단수, 복수형을 혼합하는 것은 헷갈리거나 실수하기 쉽기 때문에 지양해야 한다!  
 http://moa.co.kr/students/3248234/courses (O)
 
+* 그래서 불규칙 복수형(person/people, goose/geese)들은 다루지 않는 것이 좋다. (people보다 members가 더 좋다.)
+
 ## Resource 간 관계를 표현하는 방법
 
 **1.서브 리소스로 표현하는 방법**
