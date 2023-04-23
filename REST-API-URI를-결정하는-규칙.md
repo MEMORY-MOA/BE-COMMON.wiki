@@ -22,7 +22,7 @@ http://moa.co.kr/users/photo (O)
 **5. 전달하고자 하는 명사를 사용하되, 컨트롤 자원을 의미하는 경우 예외적으로 동사를 사용한다.** 
  
 http://moa.co.kr/time-capule/creating (X)  
-http://moa.co.kr/course/create (O)
+http://moa.co.kr/time-capule/create (O)
 
 **6. URI에 작성되는 영어를 복수형으로 작성한다.**  
 
