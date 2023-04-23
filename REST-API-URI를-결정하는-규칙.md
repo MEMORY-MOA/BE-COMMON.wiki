@@ -21,15 +21,16 @@ http://moa.co.kr/users/photo (O)
 
 **5. 전달하고자 하는 명사를 사용하되, 컨트롤 자원을 의미하는 경우 예외적으로 동사를 사용한다.** 
  
-http://moa.co.kr/time-capule/creating (X)  
-http://moa.co.kr/time-capule/create (O)
+http://moa.co.kr/time-capules/creating (X)  
+http://moa.co.kr/time-capules/create (O)
 
-**6. URI에 작성되는 영어를 복수형으로 작성한다.**  
+**6. URI에 작성되는 리소스명을 복수형으로 작성하는 것을 권장한다.**  
 
 단순유지(keep-it-simple) 규칙이 여기에 적용된다.  
 하나의 인스턴스를 복수형으로 표시하는게 문법적으로 맞지 않겠다고 생각할 수 있지만 URI의 형식을 복수형으로 사용하는 것이 실무에서 많이 사용되고 있다. => user를 한 명만 가져오더라도 여러명(users) 중 하나를 가져오는 것이기 때문  
 단수형으로 사용하는 것이 잘못된 것이 아니지만 단수, 복수형을 혼합하는 것은 헷갈리거나 실수하기 쉽기 때문에 지양해야 한다!  
-http://moa.co.kr/students/3248234/courses (O)
+즉, 일관성을 유지하는 것이 중요하다.
+http://test.co.kr/students/3248234/courses (O)
 
 * 그래서 불규칙 복수형(person/people, goose/geese)들은 다루지 않는 것이 좋다. (people보다 members가 더 좋다.)
 
