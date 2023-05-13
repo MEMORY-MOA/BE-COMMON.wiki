@@ -4,7 +4,7 @@ IntelliJ에서 File → Manage IDE Settings → Import Settings → settings.zip
 Ctrl + Alt + L 누르면 자동으로 Code Style(코딩 컨벤션) 적용  
 * 저장(ctrl+s) 시마다 코딩 컨벤션을 적용하고 싶다면   
 File → Settings → Tools → Actions on Save 또는 Settings 검색창에 Save라고 검색해서 나온 항목을 선택한다.  
-Reformat code(저장 시 자동으로 포맷 적용)을 체크한다. (Optimize imports(저장 시 사용하지 않는 import 제거)도 추가로 체크하기)
+Reformat code(저장 시 자동으로 포맷 적용)을 체크한다. (추가로 불필요한 코드 제거를 위해 Optimize imports(저장 시 사용하지 않는 import 제거)도 체크하기)
 ## CheckStyle 사용법
 CodeStyle뿐만 아니라 Naming같은 코딩 컨벤션 규칙을 준수했는 지 검사하는 도구
 * 빌드를 하거나 cmd에 gradle check 입력 시 코딩 컨벤션을 준수하지 않았다면 에러 메시지 출력
