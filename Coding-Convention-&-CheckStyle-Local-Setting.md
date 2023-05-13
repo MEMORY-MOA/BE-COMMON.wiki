@@ -1,5 +1,5 @@
 ## CodeStyle Setting 맞추기
-IntelliJ에서 File → Manage IDE Settings → Import Settings → settings.zip 클릭 → Import할 설정 항목에서 Code Style, Code Style(Schema)
+IntelliJ에서 File → Manage IDE Settings → Import Settings → settings.zip 클릭 → Import할 설정 항목에서 Code Style, Code Style(Schema) 선택
 ## CodeStyle 자동으로 적용하는 방법
 Ctrl + Alt + L 누르면 자동으로 Code Style(코딩 컨벤션) 적용, 저장(ctrl+s) 시마다 코딩 컨벤션을 적용하고 싶다면   
 File → Settings → Tools → Actions on Save 또는 Settings 검색창에 Save라고 검색해서 나온 항목을 선택한다.  
