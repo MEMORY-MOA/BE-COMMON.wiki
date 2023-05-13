@@ -1,5 +1,6 @@
 ## CodeStyle Setting 맞추기
-IntelliJ에서 File → Manage IDE Settings → Import Settings → settings.zip 클릭 → Import할 설정 항목에서 Code Style, Code Style(Schema) 선택
+* IntelliJ에서 File → Manage IDE Settings → Import Settings → settings.zip 클릭 → Import할 설정 항목에서 Code Style, Code Style(Schema) 선택  
+* Setting -> Code Style에서 Schema: Naver-coding-convention-v1.2로 변경
 ## CodeStyle 자동으로 적용하는 방법
 Ctrl + Alt + L 누르면 자동으로 Code Style(코딩 컨벤션) 적용  
 * 저장(ctrl+s) 시마다 코딩 컨벤션을 적용하고 싶다면   
