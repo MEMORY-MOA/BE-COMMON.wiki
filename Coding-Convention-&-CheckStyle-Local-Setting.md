@@ -16,3 +16,5 @@ CodeStyle뿐만 아니라 Naming같은 코딩 컨벤션 규칙을 준수했는 �
 * 파일 추가: build.gradle에서 checkstyleMain.source = fileTree에 추가하면 된다.
 ## CheckStyle 내장 플러그인이 아닌 IDE에서 직접 플러그인 설치하는 법
 https://bestinu.tistory.com/m/64
+* CheckStyle -> Check Project -> 경고 나는 파일 가서 Ctrl+Art+L or Ctrl+S 누르면(코드 스타일 적용) 보통 경고창 많이 사라진다.(어느 정도 정리해주기 때문에)
+* 코드 스타일 적용하기 전 이미 저장된 코드 포맷해주고 싶을 때 Ctrl+S 누르면 변화가 없기 때문에 Ctrl+Art+Enter 클릭
