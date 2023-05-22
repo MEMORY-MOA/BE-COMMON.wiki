@@ -14,3 +14,5 @@ CodeStyle뿐만 아니라 Naming같은 코딩 컨벤션 규칙을 준수했는 �
 현재 CheckStyle은 src/main/java에만 적용되도록 설정되어 있다. 
 * 파일 제외: checkstyle 폴더의 naver-checkstyle-suppression.xml에 추가
 * 파일 추가: build.gradle에서 checkstyleMain.source = fileTree에 추가하면 된다.
+## CheckStyle 내장 플러그인이 아닌 IDE에서 직접 플러그인 설치하는 법
+https://bestinu.tistory.com/m/64
